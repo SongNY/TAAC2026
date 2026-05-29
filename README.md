@@ -7,7 +7,7 @@ post-click CVR（点击后转化率）预测的三个模型版本与配套数据
 | 目录 | 模型 | AUC | 一句话 |
 |---|---|---|---|
 | [`hyformer-mlm/`](hyformer-mlm/) | HyFormer + MLM | 0.846681 | 4 域独立编码 + Semantic ID + MLM 联合训练 + 时间 FiLM gate |
-| [`tokenformer/`](tokenformer/) | **TokenFormer** | **0.849059** | 统一 token 序列 + per-field F 段 + 序列按时间排序 + user_dense 融合 token + V fused token |
+| [`tokenformer/`](tokenformer/) | **TokenFormer** | **0.8496** | 统一 token 序列 + per-field F 段 + 序列按时间排序 + user_dense 融合 token + V fused token |
 | [`tokenformer-nsp-mlm/`](tokenformer-nsp-mlm/) | TokenFormer + NSP + vMLM/fMLM | — | 在 TokenFormer 上加 F-MLM / V-MLM / T-NSP 三类自监督 aux loss |
 
 三个版本演进关系：HyFormer+MLM（0.8467）→ TokenFormer 把所有特征统一成 token 序列（0.8491）→ 在 TokenFormer 上叠加预训练式 aux loss。
