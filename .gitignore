@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data & artifacts (do not commit competition data or trained weights)
+*.parquet
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+checkpoints/
+semantic_id_codebooks/
+data/
